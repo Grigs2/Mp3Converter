@@ -1,0 +1,9 @@
+# Ignorar arquivos temporários do Python e do PyCharm
+__pycache__/
+*.pyc
+.idea/
+.venv/
+
+# Ignorar o conteúdo da pasta downloads e subpastas (mantendo o .gitkeep)
+downloads/*
+!downloads/.gitkeep
